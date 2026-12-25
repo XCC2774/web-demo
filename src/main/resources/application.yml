@@ -1,0 +1,22 @@
+server:
+  port: 10002
+
+spring:
+  profiles:
+    active: @profileActive@
+  application:
+    name: web-demo
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis-plus:
+  mapper-locations: classpath*:com/qskj/vnpay/mapper/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: delFlag
+      logic-delete-value: 1
+      logic-not-delete-value: 0
