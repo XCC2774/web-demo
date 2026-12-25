@@ -11,7 +11,7 @@ spring:
     time-zone: Asia/Shanghai
 
 mybatis-plus:
-  mapper-locations: classpath*:com/qskj/vnpay/mapper/*.xml
+  mapper-locations: classpath*:com/xcc/demo/mapper/*.xml
   configuration:
     map-underscore-to-camel-case: true
   global-config:

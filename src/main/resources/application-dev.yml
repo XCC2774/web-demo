@@ -16,4 +16,4 @@ spring:
 
 logging:
   level:
-    com.qskj.vnpay: info
+    com.xcc.demo: info
